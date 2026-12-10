@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-delhi-resume-template?ref=github)
 
-![NIT Delhi Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4d-5010-73ab-a90a-91e3ae1b01bf/1796829748249.webp)
+![NIT Delhi Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4d-5010-73ab-a90a-91e3ae1b01bf/1796829748249.webp)
 
 [Download the sample PDF](nit-delhi-resume-template.pdf)
 
